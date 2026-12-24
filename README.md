@@ -37,31 +37,7 @@ flutter pub get
    flutterfire configure
    ```
 
-## Yang perlu kamu lanjutkan sendiri
-
-Sengaja saya sisakan bagian yang lebih mudah-sedang supaya kamu yang kerjakan
-(bagus untuk latihan) — tapi sudah saya kasih TODO & struktur data yang
-disarankan di komentar kode:
-
-1. **Statistik & grafik tren** — buat `lib/screens/stats_screen.dart`, pakai
-   package `fl_chart` (tambahkan ke pubspec.yaml), ambil data dari
-   `HotspotProvider.hotspots` yang sudah ada, lalu group-by tanggal atau
-   wilayah untuk bikin bar/line chart.
-
-2. **Laporan manual warga** — buat `lib/screens/report_screen.dart` dengan
-   form (lokasi otomatis dari GPS + deskripsi + ambil foto dari kamera/galeri
-   pakai `image_picker`), simpan ke Firestore collection `laporan_karhutla`
-   (struktur field sudah ada di komentar `firebase_bootstrap.dart`), dan foto
-   ke Firebase Storage.
-
-3. **Notifikasi area terdekat** — tambahkan `geolocator` (sudah ada di
-   pubspec) untuk ambil posisi user, hitung jarak ke tiap hotspot (rumus
-   Haversine atau pakai `Geolocator.distanceBetween`), lalu kalau ada yang
-   < radius tertentu (misal 10km), tampilkan notifikasi pakai
-   `flutter_local_notifications`.
-
-4. **Navigasi antar screen** — tambahkan `BottomNavigationBar` di
-   `main.dart`/buat `HomeScreen` yang menghubungkan Peta, Statistik, Laporan.
+#
 
 ## Sumber data
 
